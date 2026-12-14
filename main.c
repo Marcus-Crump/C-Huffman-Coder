@@ -31,11 +31,8 @@ int main(int argc, char* argv[]) {
 		frq_map[c]++;
 	
 	}
+	
 
-	printf("Frequencies:\n");
-	for(int i = 0; i < 256; i++) {
-		printf("%c: %i\n", i, frq_map[i]);
-	}
 
 	return 0;
 }
