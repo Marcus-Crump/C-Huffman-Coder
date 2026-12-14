@@ -1,6 +1,11 @@
 #include <stdio.h>
 
-int main() {
+int main(int argc, char* argv[]) {
+	if(argc < 2) {
+		printf("File name not included\n");
+		printf("Program terminated\n");
+		return 0;
+	}
 
 	// get file from cli
 	// open file and store in FILE type
@@ -12,7 +17,19 @@ int main() {
 	
 // TODO: December 14, 2026
 // Open file, read, then store chars
-
+	FILE *fptr;
 	
+	if(!(fptr = fopen(argv[1],"r"))) {
+		printf("File %s does not exist\n",argv[1]);
+		printf("Program terminated\n");
+		return 0;
+	}
+
+	char c;
+	while((c = getc(fptr)) != EOF) {
+		printf("%c\n",c);
+	
+	}
+
 	return 0;
 }
