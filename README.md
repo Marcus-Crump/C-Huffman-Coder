@@ -10,6 +10,8 @@ At the time of writing this on December 14, 2026, it is day one of both learning
 # How to Use
 At this time, there is nothing to use, simply use a C compiler of your choosing and compile the main file. 
 <br>
+For example, I am using gcc, so I simply run ```gcc main.c -o Huffman```
+<br>
 At a later date, I am hoping to add a MAKE file so that you can just run that and use the program. 
 <br><br>
 Wish me luck...
