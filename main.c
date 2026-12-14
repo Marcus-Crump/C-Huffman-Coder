@@ -18,7 +18,7 @@ int main(int argc, char* argv[]) {
 // TODO: As of December 14, 2026
 // store chars
 	FILE *fptr;
-	int frq_map[256] = { 0 };
+	int frq_tbl[256] = { 0 };
 	
 	if(!(fptr = fopen(argv[1],"r"))) {
 		printf("File %s does not exist\n",argv[1]);
@@ -29,10 +29,7 @@ int main(int argc, char* argv[]) {
 	char c;
 	while((c = getc(fptr)) != EOF) {
 		frq_map[c]++;
-	
 	}
 	
-
-
 	return 0;
 }
