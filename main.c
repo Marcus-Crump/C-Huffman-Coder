@@ -15,9 +15,10 @@ int main(int argc, char* argv[]) {
 	// store frequencies in binary tree
 	// ???
 	
-// TODO: December 14, 2026
-// Open file, read, then store chars
+// TODO: As of December 14, 2026
+// store chars
 	FILE *fptr;
+	int frq_map[256] = { 0 };
 	
 	if(!(fptr = fopen(argv[1],"r"))) {
 		printf("File %s does not exist\n",argv[1]);
@@ -27,8 +28,13 @@ int main(int argc, char* argv[]) {
 
 	char c;
 	while((c = getc(fptr)) != EOF) {
-		printf("%c\n",c);
+		frq_map[c]++;
 	
+	}
+
+	printf("Frequencies:\n");
+	for(int i = 0; i < 256; i++) {
+		printf("%c: %i\n", i, frq_map[i]);
 	}
 
 	return 0;
