@@ -10,10 +10,8 @@ At the time of writing this on December 14, 2026, it is day one of both learning
 # How to Use
 At this time, there is nothing to use, simply use a C compiler of your choosing and compile the main file. 
 <br>
-For example, I am using gcc, so I simply run ```gcc main.c -o Huffman```
+For example, I am using gcc, so I simply run ```gcc main.c huffmantree.c -o Huffman```
 <br>
 At a later date, I am hoping to add a MAKE file so that you can just run that and use the program. 
-<br>
-At this time, there are other files that have yet to be implemented into main and cannot/should not be compiled
 <br><br>
 Wish me luck...
