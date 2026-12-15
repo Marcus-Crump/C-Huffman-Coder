@@ -1,4 +1,5 @@
 #include <stdio.h>
+#include "huffmantree.h"
 
 int main(int argc, char* argv[]) {
 	if(argc < 2) {
@@ -7,9 +8,6 @@ int main(int argc, char* argv[]) {
 		return 0;
 	}
 
-	// get file from cli
-	// open file and store in FILE type
-	// read file 1 byte (char) at a time
 	// ...This is where I need to learn about huffman...
 	// get char freq
 	// store frequencies in binary tree
@@ -18,7 +16,7 @@ int main(int argc, char* argv[]) {
 // TODO: As of December 14, 2026
 // store chars
 	FILE *fptr;
-	int frq_tbl[256] = { 0 };
+	Item table[SIZE] = { 0, 0, false };
 	
 	if(!(fptr = fopen(argv[1],"r"))) {
 		printf("File %s does not exist\n",argv[1]);
@@ -28,8 +26,18 @@ int main(int argc, char* argv[]) {
 
 	char c;
 	while((c = getc(fptr)) != EOF) {
-		frq_map[c]++;
+		table[c].value = c;
+		table[c].freq++;
+		table[c].is_char = true;
 	}
-	
+
+	printf("Value\tfreq\tis_char\n");
+	for(int i = 0; i < SIZE; i++) {
+		Item s = table[i];
+		if(s.is_char) {
+			printf("%c\t%i\t%i\n", s.value, s.freq, s.is_char);
+		}
+	}
+
 	return 0;
 }
