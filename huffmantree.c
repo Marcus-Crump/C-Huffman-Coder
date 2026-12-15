@@ -1,11 +1,4 @@
 #include "huffmantree.h"
-#include <stdint>
-
-#define SIZE 256
-
-// Using an array as a heap for quicker access
-//TODO: How will you differentiate between the char freq and the combined freq?
-int minheap[256];
 
 /**
  * Returns index of parent for the given child node/index
