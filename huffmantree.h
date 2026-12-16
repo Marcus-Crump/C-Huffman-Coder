@@ -12,7 +12,15 @@ typedef struct arrayitem {
 } Item;
 
 // Using an array as a heap for quicker access
-int minheap[256];
+Item minheap[256];
 
+
+int get_parent_index(int child);
+
+int get_left_child_index(int parent);
+
+int get_right_child_index(int parent);
+
+void create_freq_heap(int* heap, int* freqs);
 
 #endif
