@@ -8,8 +8,9 @@ Seeing as I have been denied into UT's CS program, I figured I would make my own
 At the time of writing this on December 14, 2026, it is day one of both learning how huffman coding works, as well as how I will go about implementing this solution. 
 
 # How to Use
-At this time, there is nothing to use, simply use a C compiler of your choosing and compile the main file. 
-<br>
-For example, I am using gcc, so I simply run ```gcc main.c huffmantree.c -o Huffman```
+Run ```gcc main.c huffmantree.c -o Huffman```<br>
+Then, make sure you have a file to use for an input, run ```./Huffman <filename> ```<br>
+Depending on the state of development, the application could output a variety of things. Below will be a section to inform you on the applications current output.<br>
+Current Output as of Dec. 16, 2026: A list of chars and their frequencies separated by a line of '-' and then the min sorted list of the same chars (currently not working so it outputs an odd list)
 <br><br>
 Wish me luck...
