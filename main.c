@@ -31,22 +31,22 @@ int main(int argc, char* argv[]) {
 		table[c].is_char = true;
 	}
 
-	printf("Value\tfreq\tis_char\n");
+	printf("Value\tfreq\n");
 	for(int i = 0; i < SIZE; i++) {
 		Item s = table[i];
 		if(s.is_char) {
-			printf("%c\t%i\t%i\n", s.value, s.freq, s.is_char);
+			printf("\"%c\"\t%i\n", s.value, s.freq);
 		}
 	}
 	
 	create_freq_heap(minheap,table);
 	printf("--------------------------------------------------------------------------------\n");
 
-	printf("Value\tfreq\tis_char\n");
+	printf("Value\tfreq\n");
 	for(int i = 0; i < SIZE; i++) {
 		Item s = minheap[i];
 		if(s.is_char) {
-			printf("%i: %c\t%i\t%i\n", i, s.value, s.freq, s.is_char);
+			printf("%i: \"%c\"\t%i\n", i, s.value, s.freq);
 		}
 	}
 
