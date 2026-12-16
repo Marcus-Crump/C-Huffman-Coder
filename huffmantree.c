@@ -24,16 +24,17 @@ int get_right_child_index(int parent) {
 	return (2 * parent) + 2;
 }
 
-void create_freq_heap(int* heap, int* freqs) {
+void create_freq_heap(Item* heap, Item* table) {
 	int parent;
 	for(int i = 0; i < SIZE; i++){
 		int cur = i;
-		parent = ((parent = get_parent_index(i)) > 0) ? parent : 0;
+		parent = parent = get_parent_index(i);
 
 		// place item in the end of the array
-		heap[cur] = freqs[cur];
+		heap[cur] = table[cur];
+		
 		// compare item to parent
-		while(heap[cur] > heap[parent]) {
+		while(heap[cur].freq > heap[parent].freq) {
 			// if parent is less than child, swap child and parent
 			// repeat until parent is greater than, or until child is root
 		}
