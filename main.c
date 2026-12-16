@@ -38,6 +38,17 @@ int main(int argc, char* argv[]) {
 			printf("%c\t%i\t%i\n", s.value, s.freq, s.is_char);
 		}
 	}
+	
+	create_freq_heap(minheap,table);
+	printf("--------------------------------------------------------------------------------\n");
+
+	printf("Value\tfreq\tis_char\n");
+	for(int i = 0; i < SIZE; i++) {
+		Item s = minheap[i];
+		if(s.is_char) {
+			printf("%i: %c\t%i\t%i\n", i, s.value, s.freq, s.is_char);
+		}
+	}
 
 	return 0;
 }
