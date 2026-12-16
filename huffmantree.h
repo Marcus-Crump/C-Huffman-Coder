@@ -12,7 +12,7 @@ typedef struct arrayitem {
 } Item;
 
 // Using an array as a heap for quicker access
-Item minheap[SIZE];
+extern Item minheap[SIZE];
 
 
 int get_parent_index(int child);

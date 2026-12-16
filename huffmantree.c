@@ -1,5 +1,7 @@
 #include "huffmantree.h"
 
+Item minheap[SIZE];
+
 /**
  * Returns index of parent for the given child node/index
  * @param child current index in the tree array
